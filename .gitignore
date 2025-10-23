@@ -1,0 +1,80 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+/ios/.symlinks/
+/ios/Flutter/App.framework
+/ios/Flutter/Flutter.framework
+/ios/Flutter/Generated.xcconfig
+/ios/Runner/GeneratedPluginRegistrant.*
+/ios/Runner.xcworkspace/
+/ios/Pods/
+/ios/ServiceDefinitions.json
+/windows/flutter/ephemeral/
+/windows/flutter/generated_*.{h,cpp}
+/windows/flutter/generated_plugins.cmake
+/windows/runner/GeneratedPluginRegistrant.*
+/linux/flutter/ephemeral/
+/linux/flutter/generated_*.{h,cc}
+/linux/flutter/generated_plugins.cmake
+/linux/runner/GeneratedPluginRegistrant.*
+/macos/Flutter/ephemeral/
+/macos/Flutter/Generated.xcconfig
+/macos/Flutter/GeneratedPluginRegistrant.*
+/macos/Pods/
+/macos/Runner.xcworkspace/
+/web/cache/
+/web/scripts/
+
+# Android
+android/app/src/debug
+android/app/src/profile
+android/app/src/release
+android/app/.cxx/
+android/app/build/
+android/build/
+android/.gradle/
+android/gradle/wrapper/gradle-wrapper.jar
+android/*.iml
+android/gradle.properties
+android/local.properties
+android/key.properties
+android/app/google-services.json # Usually ignored, add if needed
+
+# IDE specific files - IntelliJ / Android Studio
+*.iml
+.idea/
+modules.xml
+.idea/libraries/
+.idea/modules.xml
+.idea/runConfigurations/
+.idea/workspace.xml
+.idea/shelf/
+
+# VS Code
+.vscode/
+
+# Build files
+build/
+
+# Generated plugin files
+lib/generated_plugin_registrant.dart
+
+# Sensitive files
+*.jks
+*.keystore

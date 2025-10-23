@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "485162250281",
+    "project_id": "pro-sport-store",
+    "storage_bucket": "pro-sport-store.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:485162250281:android:d83a202f5b7f5539f9ec38",
+        "android_client_info": {
+          "package_name": "com.example.pro_sport_store"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTWZoE2bzl4-dyB8LuEzjXovYnH3YXhuE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
